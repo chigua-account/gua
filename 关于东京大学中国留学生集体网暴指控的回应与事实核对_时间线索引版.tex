@@ -1,0 +1,645 @@
+% !TeX program = xelatex
+\documentclass[UTF8,12pt,a4paper,zihao=-4]{ctexart}
+\usepackage[a4paper,top=2.6cm,bottom=2.6cm,left=2.8cm,right=2.8cm,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Songti SC}
+\setCJKsansfont{PingFang SC}
+\newfontfamily\CJKsymbolfont{Arial Unicode MS}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{needspace}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{xeCJKfntef}
+\usepackage[normalem]{ulem}
+\usepackage{hyperref}
+\graphicspath{{assets/}}
+\definecolor{navblue}{HTML}{163B5C}
+\definecolor{hlred}{HTML}{C00000}
+\let\rawCJKunderline\CJKunderline
+\newcommand{\emred}[1]{{\color{hlred}\rawCJKunderline{#1}}}
+\newcommand{\hlred}[1]{\emred{#1}}
+\renewcommand{\textbf}[1]{\emred{#1}}
+\renewcommand{\CJKunderline}[1]{\emred{#1}}
+% \BuildID 由 build.sh 每次编译传入随机值（无则用 local），仅写入 PDF 元数据，
+% 保证每次生成的 PDF 内容与 hash 都不同，不影响任何可见排版。
+\providecommand{\BuildID}{local}
+\hypersetup{colorlinks=true,linkcolor=navblue,urlcolor=navblue,pdftitle={关于东京大学中国留学生集体网暴指控的回应与事实核对},pdfauthor={材料整理稿},pdfkeywords={build-\BuildID}}
+\ctexset{section={format=\Large\bfseries\color{navblue},beforeskip=1.5ex,afterskip=.8ex,afterindent=false},subsection={format=\large\bfseries\color{navblue},beforeskip=1.2ex,afterskip=.6ex,afterindent=false}}
+\setstretch{1.5}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.25em}
+\renewcommand{\contentsname}{目录（按时间线导航）}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 关于“东京大学中国留学生集体网暴”指控的回应与事实核对}
+\fancyfoot[C]{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\begin{document}
+\begin{titlepage}\thispagestyle{empty}\raggedright\vspace*{0.55cm}
+{\zihao{1}\bfseries\color{navblue} 关于“东京大学中国留学生\par}
+{\zihao{1}\bfseries\color{navblue} 集体网暴”指控的回应与事实核对\par}
+\vspace{1.1cm}
+\begin{minipage}{\textwidth}\setstretch{1.4}\setlength{\parindent}{2em}
+2026年7月6日至7月7日，曾某先后在公开社交平台及其发布的\CJKunderline{《完整时间线》}中，将发生于东大新生群、个人粉丝群及后续其他群聊中的一系列争议，描述为自己遭受了来自\textbf{东京大学中国留学生的持续性、集体性网络霸凌}。\par
+从事件相关群聊参与者的角度看，这一叙述省略了争议发生前的长期背景，也混同了不同时间、不同群聊、不同人员实施的不同性质行为。\par
+\textbf{因此，本文件旨在对事件经过及相关公开说法作出回应。}\par
+本文并不主张事件中所有人的所有言论都是正确的，也明确反对人身攻击、黄谣、恶意造谣及不当公开个人信息等行为。但同样需要指出，\hlred{具体行为应由具体行为人负责}，不应将复杂冲突重新概括为一场由“东大中国留学生”单方面发动的集体网暴。\par
+\textbf{本文件希望呈现的，是所谓“完整时间线”中没有被完整呈现的另一部分事实。}\par
+\end{minipage}
+\vfill\end{titlepage}
+\pagenumbering{Roman}
+\section*{省流摘要}
+\addcontentsline{toc}{section}{省流摘要}
+\textbf{事件起点。}2026年6月20日至7月3日期间，\CJKunderline{曾某多次在东大新生群发布与参选及投票相关的信息}。随着宣传持续时间延长，部分群成员逐渐产生不满，并于7月1日至3日间与曾某及其支持者发生争执。\par
+\textbf{事件转移。}为减少对新生群公共交流空间的占用，有群成员建议另行建立应援或粉丝群，故粉丝群于7月4日建立。部分对前期拉票行为不满的用户进入曾某自行建立的粉丝群，而\CJKunderline{曾某认为粉丝群中的言论是对其进行围剿的网暴行为}。\par
+\textbf{主要矛盾升级节点。}7月6日凌晨，曾某在粉丝群表示，将记录部分成员的姓名及学科信息，并联系学友会进行处理。此后，她又在群内发布了一名群成员的学会海报，其中包含真实姓名和研修室等可识别信息，引发进一步争议。\par
+同日，\CJKunderline{曾某在X上以日文发文，将事件描述为遭受中国留学生群体的网络霸凌}。事件随后进入日本网络舆论和媒体报道范围，\CJKunderline{相关评论中开始出现针对在日中国留学生乃至中国人的攻击性言论}。7月7日晚上，曾某在社交媒体上发出《完整时间线》这一PDF，也将之前的行为控诉为“组织霸凌”，相关评论中也出现了针对日本留学生的攻击。\par
+\textbf{需要特别区分的问题。}7月6日晚，其他群聊中确实出现了针对曾某的毫无根据的黄谣，\hlred{但相关黄谣并非来自曾某粉丝群，且粉丝群及后续群聊中亦有成员明确反对和制止此类内容}。因此，黄谣问题不应与粉丝群中的反串、阴阳或其他争议性言论混为一谈。\par
+综上，本文认为，本次事件并非一场从某次正常拉票后突然开始、由东京大学中国留学生单方面发动的集体网络霸凌。\CJKunderline{它更接近于一场由持续多日的拉票争议引发，并在后续群聊冲突、粉丝群反串、个人信息公开、跨平台发声、媒体传播及外部极端言论中不断升级的复杂事件}。\hlred{具体行为应由具体行为人负责}，不应将不同时间、不同群聊、不同人员的行为统一归责于整个东大中国留学生群体。\par
+\textbf{补充信息。}本文另在“瓜”部分整理了一些额外收集到的信息，例如曾某的学历歧视言论、以及被质疑的“假学霸人设”等，供读者参考。\par
+此外，本文介绍东大 Miss Con 的赛事形式、组织与商业运作及相关争议。本文核查认为，该比赛并非由东京大学校方主办、认证或管理，与校方不存在正式的组织隶属关系；其实际运作涉及学生团体、商业平台以及投票、直播、广告和赞助等流量与利益机制。因此，参赛、入围或获奖不应被理解为东京大学校方对候选人学业能力、品行或其他个人表现作出的认定。\par
+\clearpage
+\phantomsection
+\section*{Miss Con 简介}
+\addcontentsline{toc}{section}{Miss Con 简介}
+“Miss Con”是日语“ミスコンテスト”的简称，也就是校园选美比赛。东京大学相关赛事现在使用的名称是“ミス＆ミスター東大コンテスト”。候选人经过筛选后，会用几个月时间经营社交媒体、参加网络投票和直播活动，最后选出男女组的冠军和亚军。\par
+东大 Miss Con 由学生团体“東京大学広告研究会”主办。[1] 这个团体使用东京大学的名称，成员也主要来自东大，但它与东京大学校方没有隶属关系。东京大学将其称为未完成校内登记的学生团体，并明确表示，这场比赛由企业赞助，也被用于企业宣传，与学校的教育和研究活动无关。[2]\par
+比赛背后还有一套商业体系。MISCOLLE 负责候选人页面和网络投票，其运营公司株式会社エイジ\textperiodcentered{}エンタテインメント同时承接赛事赞助、广告、媒体采访和候选人的工作联系。直播平台、票务平台和赞助企业也参与其中。[3][4]\par
+这场比赛对每一方都有价值。学生团体借此扩大影响力，平台获得流量，赞助商得到宣传，直播平台获得用户和消费。候选人则可能得到名气、工作邀请和进入娱乐行业的机会。不过，真正承受网络攻击和长期名誉风险的，主要还是候选人本人。\par
+围绕东大 Miss Con 的争议，也不只是“该不该按外貌选冠军”。2020 年，主办团体内部发生了针对候选人的性骚扰和诽谤中伤；过去的企业宣传也曾超过校园节规定的范围；近年来，直播礼物和网络热度又进入了评选过程。[2][7][8]\par
+2025 年的情况尤其说明问题。候选人須賀ありさ在社交媒体上引发大量争议后，直播排名明显上升，最后获得了“ミス東大”冠军。主办方提醒了她，但比赛、直播和拉票继续进行。[1][9] 这种处理方式使炎上带来的观看、评论和粉丝增长继续转化为比赛热度。主办方未必主动制造争议，但现行规则确实能够吸收争议产生的流量。\par
+\clearpage
+\tableofcontents
+\clearpage
+\section*{时间线索引}\addcontentsline{toc}{section}{时间线索引}
+\noindent 下表按原文中出现的时间顺序列出节点。点击“原文页码”可跳转至相应原文位置。\par\vspace{0.6em}
+\begin{longtable}{>{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{8.0cm} >{\centering\arraybackslash}p{1.25cm}}
+\toprule 时间 & 事件 & 页码\\ \midrule\endhead
+6月20日至7月2日 & 连日洗版催票，新生群由撑转烦。 & \hyperref[p:29]{\pageref*{p:29}}\\
+7月1日至7月2日 & 不满声浪爆发，群内开撕。 & \hyperref[p:34]{\pageref*{p:34}}\\
+7月3日 & 再贴催票帖，撑者搬“中国人义务”论惹火。 & \hyperref[p:40]{\pageref*{p:40}}\\
+7月4日 & 另起炉灶建应援群，战线转移。 & \hyperref[p:49]{\pageref*{p:49}}\\
+7月6日凌晨 & 扬言记下同学姓名学科，转手起底成员真名研修室。 & \hyperref[p:61]{\pageref*{p:61}}\\
+7月6日早上及下午 & 转战日本 X，日文发文自称遭中国留学生网暴。 & \hyperref[p:78]{\pageref*{p:78}}\\
+7月6日下午 & “霸凌”说登上雅虎新闻，仇华言论涌现。 & \hyperref[p:93]{\pageref*{p:93}}\\
+7月6日晚 & 他群爆黄谣，粉丝群反发声抵制。 & \hyperref[p:72]{\pageref*{p:72}}\\
+7月7日 & 抛出《完整时间线》，舆论再外溢。 & \hyperref[p:100]{\pageref*{p:100}}\\
+\bottomrule\end{longtable}
+\clearpage
+\pagenumbering{arabic}
+\phantomsection\label{p:21}
+\section*{事件主要经过}
+\addcontentsline{toc}{section}{事件主要经过}
+\phantomsection\label{p:23}
+\textbf{涉及群聊}：东大新生群（由东大学友会创建）、曾某粉丝群（由曾某创建）\par
+\phantomsection\label{p:24}
+为保护事件相关人员隐私，本文已对截图中除曾某以外的相关人员头像、昵称及其他可识别信息进行打码处理。对于曾某的账号昵称，本文同样进行了遮挡处理。由于本文涉及多个群聊及公开平台截图，为便于读者辨认不同截图中同一发言主体，本文保留了曾某在相关公开社交媒体账号中使用的头像。该处理仅用于对应事件材料中的发言主体，不用于公开或扩散任何额外个人信息。\CJKunderline{以下头像均为曾某相关公开账号在事件期间使用的头像示例}：\par
+\phantomsection\label{p:26}
+\begin{center}
+% 事件正文开始后，全部截图统一缩小约 10%，以改善页面留白与阅读节奏。
+\let\fullsizeincludegraphics\includegraphics
+\renewcommand{\includegraphics}[2][]{\scalebox{0.90}{\fullsizeincludegraphics[#1]{#2}}}
+\includegraphics[width=.72\textwidth,keepaspectratio]{avatar_strip.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:28}
+\subsection*{东大新生群}
+\addcontentsline{toc}{subsection}{东大新生群}
+\phantomsection\label{p:29}
+\CJKunderline{6月20日至7月2日期间}，曾某多次在新生群发布大段文字、链接、语音及帖子，为其投票活动拉票。起初表示支持者众多，\CJKunderline{但经过长达十余天的频繁刷屏，已}\CJKunderline{逐渐}\CJKunderline{引起部分群成员的反感。}\par
+\phantomsection\label{p:30}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_001.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:31}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{new_pic_2.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:34}
+7月1日与7月2日，\CJKunderline{有群成员对曾某的行为直接表达不满}，引发群内争吵。有人指出，曾某去年曾以“东理”身份对他人说出“小心点，这个群基本都是东理的”一类具有威胁意味的话语，与其今年展现的“乖乖女”人设反差巨大。加之其连续多日的拉票行为，导致他人对其产生强烈抵触情绪。\par
+\phantomsection\label{p:36}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_004.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_005.png}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_006.png}
+\end{center}
+\vspace{.15em}
+\Needspace{.58\textheight}
+\phantomsection\label{p:37}
+去年 10 月曾某群内发言：\par
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_007.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_008.png}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:38}
+曾某在自己发送的pdf中解释，其此前的“小心点”属于“调侃式回应”。本文并不否认这一解释存在可能。但也正因如此，\textbf{本文认为，判断一段群聊内容是否构成攻击，本就应结合语境、双方关系和实际表达，而不能将带有反串、玩笑或阴阳性质的言论全部脱离语境，单方面归纳为“持续网络霸凌”。}\par
+\phantomsection\label{p:40}
+7月3日，处于风口浪尖的曾某\CJKunderline{再次发布投票信息，再度引发争执}。当有人表达不满时，曾某的支持者出面维护并在对话中说出“支持是中国人的义务”等言论，引发群内成员的强烈不满。\par
+\phantomsection\label{p:41}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_009.png}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_010.png}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_011.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:44}
+此时有人提议，为避免进一步占用新生群的公共交流空间，曾某可自行新建粉丝群。此后，事件中心转移至该粉丝群。因此，\textbf{本文认为，本次争议并非始于7月}\textbf{1}\textbf{日一次正常拉票后突然出现的无端攻击，而是在持续多日的宣传已经引发不满后逐步爆发。}\par
+\phantomsection\label{p:45}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_012.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:48}
+\subsection*{粉丝群}
+\addcontentsline{toc}{subsection}{粉丝群}
+\phantomsection\label{p:49}
+7月4日凌晨，曾某创建了粉丝应援群。曾某后续在推特平台上将粉丝群的言论描述为网暴，但根据群聊记录，其中\hlred{并无任何直接针对曾某的人身攻击或辱骂话语}，反而多为“好厉害”“又美又有实力”“漂亮姐姐”等话语。\CJKunderline{为数不多的带有攻击性的言论，仅是针对行为过于}\CJKunderline{异常}\CJKunderline{的用户所说}，如“黑子自己退群吧”“黑子能不能滚”。此外，此粉丝群为曾某自己所建，与其在推特回复的“学校关联的微信群”和“群聊负责人沟通后无果”不符。\par
+\phantomsection\label{p:53}
+曾某在群内要求投票：\par
+\phantomsection\label{p:54}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{new_pic_5.png}
+\end{center}
+\phantomsection\label{p:53}
+群内成员的言论：\par
+\phantomsection\label{p:54}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_013.jpg}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_014.png}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:55}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_015.jpg}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_016.png}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:56}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_017.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_018.png}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:57}
+曾某声称被几十名校友霸凌：\par
+\phantomsection\label{p:58}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_019.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:61}
+7月6日凌晨，曾某在粉丝群发消息表示，对于7月5日之后仍然继续的同学，她会与学友会会长联系，记录姓名及学科信息并予以着重处理。但当晚，\hlred{学友会即发表声明，表示与其个人行为切割}。\par
+\phantomsection\label{p:63}
+\begin{center}
+\includegraphics[width=.60\textwidth,height=.38\textheight,keepaspectratio]{img_020.png}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\includegraphics[width=.63\textwidth,height=.38\textheight,keepaspectratio]{img_021.png}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.48\textheight,keepaspectratio]{img_022.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:65}
+同样在7月6日凌晨，曾某在群内发布了一位粉丝群成员的学会海报，\hlred{其中包含该成员的真实姓名及研修室信息}。此举引发群内成员质疑，认为该“\CJKunderline{开盒}”行为性质恶劣，并有人表示因此粉转黑。\par
+\phantomsection\label{p:66}
+\phantomsection\label{p:67}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[width=\linewidth,height=.37\textheight,keepaspectratio]{img_023.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[width=\linewidth,height=.37\textheight,keepaspectratio]{new_pic_7.png}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:68}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[width=\linewidth,height=.37\textheight,keepaspectratio]{img_025.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[width=\linewidth,height=.37\textheight,keepaspectratio]{img_026.png}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:69}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_027.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_028.png}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:72}
+7月6日晚，其他群聊中出现了针对曾某的毫无根据的黄色谣言。\CJKunderline{粉丝群成员及后续相关群聊成员明确表示反对，并要求停止传播此类不实内容}。相关更多情况详见后文“关于曾某异议部分”第11条。\par
+\phantomsection\label{p:73}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_029.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:77}
+\subsection*{外网社媒}
+\addcontentsline{toc}{subsection}{外网社媒}
+\phantomsection\label{p:78}
+7月6日早上与下午，曾某在X上用日文发文，声称自己遭遇了中国留学生团体的网暴。\CJKunderline{相关}\CJKunderline{评论随即出现了攻击全体}\CJKunderline{中国人或日本留学生}\CJKunderline{的言论。}\par
+\phantomsection\label{p:79}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_030.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_031.jpg}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:80}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_032.jpg}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_033.png}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_034.png}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_035.jpg}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_036.jpg}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:84}
+有人据此质疑：曾某此前在 X 上亦曾遭遇性骚扰及辱骂性评论，\CJKunderline{但这些行为并未被其以同样方式描述为“霸凌”}；与此同时，其公开发文所引发的部分日本网络评论中出现了针对中国留学生乃至中国人的攻击性内容。下图中的"チン騎士" (请自行翻译)是曾某自己截图说的好玩的外网评论。\par
+\phantomsection\label{p:85}
+此外，\CJKunderline{即使}\CJKunderline{X}\CJKunderline{上日本人的恶意比中国同胞大得多，她却在遭受所谓}\CJKunderline{“}\CJKunderline{霸凌}\CJKunderline{”}\CJKunderline{之后第一时间使用国外媒体的}\CJKunderline{X}\CJKunderline{而非小红书或微博，且用日文来进行”告洋状“}，有人表示并不清楚这种\hlred{给别人递刀}的行为是何种居心。\par
+\phantomsection\label{p:87}
+\begin{center}
+\includegraphics[width=.92\textwidth,keepaspectratio]{new_pic_3.png}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_039.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_040.png}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:89}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_041.png}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_042.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_043.jpg}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_044.jpg}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_045.jpg}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:90}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_046.jpg}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:91}
+此处是7月4日的抖音采访视频，提到被日本人言论攻击\par
+\phantomsection\label{p:93}
+7月6日下午，曾某声称遭受中国同胞霸凌的事件登上了Yahoo新闻，在日本社会的影响力进一步扩大，\CJKunderline{网络上出现了更多攻击在日中国留学生、乃至全体中国人的负面言论}\CJKunderline{。}\par
+\phantomsection\label{p:94}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_047.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:96}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_048.png}
+\end{center}
+\vspace{.15em}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_049.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:97}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_050.jpg}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:98}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_051.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:100}
+7月7日，有粉丝群成员表示，自己作为曾为其投过票的普通路人，因为曾某的一系列行为，突然遭受了许多针对中国留学生的负面评价和人身攻击，认为自己成为了她\CJKunderline{参选路上的流量牺牲品}，感到十分失望和遗憾。\par
+\phantomsection\label{p:101}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_052.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:104}
+\section*{关于曾某PDF异议部分}
+\addcontentsline{toc}{section}{关于曾某PDF异议部分}
+\phantomsection\label{p:105}
+原文pdf一共有10个点，在这里按照顺序对原文提出异议，如有兴趣请按照曾某pdf原文进行索引。\par
+\phantomsection\label{p:106}
+第一点：\par
+\phantomsection\label{p:107}
+会长仅表述为“你也可以宣传一下”，不代表曾某可以在官方新生群中进行连续多日的宣传。\hlred{获准宣传并不等于对持续高频宣传没有异议。}\par
+\phantomsection\label{p:108}
+第三点： \par
+\phantomsection\label{p:109}
+曾某表示“小心点”是“调侃式回复”。\CJKunderline{那么，}\CJKunderline{对于}\CJKunderline{曾某粉丝群中不带攻击不带脏字的}\CJKunderline{她所谓的“网暴”}\CJKunderline{言论，他人是否也可以同样解释为“调侃式发言”？}\par
+\phantomsection\label{p:110}
+PDF中提到“最初发表人身攻击言论的成员被管理员移出群聊”，但实际情况为该成员因看不下去而主动退群。\par
+\phantomsection\label{p:111}
+第四点：\par
+\phantomsection\label{p:112}
+PDF声称“为了避免影响其他同学，我主动建立了自己的应援群”。而实际情况是群内同学建议她为避免影响他人，另建粉丝群。\par
+\phantomsection\label{p:113}
+第五点：\par
+\phantomsection\label{p:114}
+关于“持续遭遇：阴阳、嘲讽、反串”。\textbf{从聊天记录来看，基本只能得出“阴阳”或“反串”的结论，甚至连明显的“嘲讽”都难以确认，“人身攻击”和“辱骂”则更不存在。}\CJKunderline{若仅凭这些即可构成网暴，那么此前曾某在群内连续多日拉票的行为同样引发众人不适，这是否也构成一种网暴？}\par
+\phantomsection\label{p:115}
+关于所谓“利用照片制作AI图片进行调侃”的情况，需要结合具体背景理解。现有相关图片，主要是在正常投票页面的基础上添加了“豆包AI”生成水印。\CJKunderline{这些图片并未对曾某本人的面部、身体特征、表情或姿态进行修改，其主要表达对象并非曾某个人形象，而是针对投票过程和宣传方式的讽刺表达。}\par
+需要指出的是，相关AI图片并非脱离背景突然出现。此前，曾某曾多次发表关于投票提醒、投票完成确认以及截图反馈等的言论。在这一背景下，部分成员使用带有AI水印的投票图片，主要用于表达对上述交流方式的调侃和讽刺。因此，若仅将相关图片描述为“利用个人照片制作AI图片”，而忽略其产生背景，可能导致公众对图片目的产生片面理解。\par
+同时，对于网络讽刺表达，也应区分针对行为方式的调侃与针对个人身份或外貌的人身攻击，二者不应简单等同。\par
+\phantomsection\label{p:116}
+\phantomsection\label{p:117}
+\begin{center}
+\includegraphics[width=\textwidth,height=.5\textheight,keepaspectratio]{ai_new.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:120}
+ 所谓“公主”并非阴阳怪气，而是出自曾某本人在直播中提到的“公主学习法”。\par
+\phantomsection\label{p:121}
+第六点\par
+\phantomsection\label{p:122}
+关于与学友会会长的沟通，现有PDF所展示的相关截图未包含会长的完整回复，因此，仅凭该截图尚不足以证明学友会或会长明确支持其后续处理方式。\par
+\phantomsection\label{p:123}
+PDF声称“针对我的攻击仍持续发生”，\CJKunderline{但}\CJKunderline{该部分所附截图主要}\CJKunderline{是}\CJKunderline{针对所谓“黑子”的言论}\CJKunderline{，}\CJKunderline{尚不足以直接证明这些言论属于针对曾某本人的持续攻击}。\par
+\phantomsection\label{p:124}
+第七点：\par
+\phantomsection\label{p:125}
+PDF称“我在极度愤怒中截图了该同学对非好友也公开的朋友圈”。\hlred{“极度愤怒”这一主观表述无法为曾某的“开盒”行为开脱}。如果这能成为合理解释，\CJKunderline{那么粉丝群成员是否也可以声称自己是在“极度不}\CJKunderline{满”的情绪下加入粉丝群进行反串？}更何况，所谓的反串行为并未造成人身攻击与人身威胁。\par
+\phantomsection\label{p:126}
+第八点：\par
+\phantomsection\label{p:127}
+“事件进一步升级”部分中提到“甚至出现针对我的虚假黄色谣言（黄谣）“，该表述容易使读者误以为黄谣来自粉丝群，然而\hlred{黄谣来自其他群而非粉丝群，且黄谣出现之后遭到了粉丝群成员的强烈抵制。}\textbf{ }\par
+\phantomsection\label{p:128}
+\begin{center}
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_056.jpg}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[height=.38\textheight,keepaspectratio]{img_057.jpg}
+\end{minipage}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:130}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_058.jpg}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:132}
+在随后的吃瓜群里，针对群内出现的部分带有性暗示、缺乏事实依据的言论，大部分成员明确表示不认同并要求撤回。相关内容出现后，群内发布公告，表达对未经核实性相关传言的抵制，并提示成员避免继续传播或借此攻击他人。 \par
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_059.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:133}
+\section*{瓜}
+\addcontentsline{toc}{section}{瓜}
+\phantomsection\label{p:134}
+来自他人提供信息：\par
+\phantomsection\label{p:135}
+曾某遭质疑一开始硬凹学霸人设，强调自己是东京大学+理化学研究所少数的硕士学生（实际上只是在riken偶尔做做实验），被多位本科校友扒GPA 1.2 托福40，因为发现学霸人设立不住了便发帖自称小笨猪；在小红书承认自己小笨猪后转头又在X上发文介绍自己的学习方法。在中国人面前学霸人设崩塌了后又去日本人面前营造学霸人设。\par
+此外，其在日本大学学部就读四年后的日语表现也受到质疑。除公开采访中的日语表达外，其 Miss Con 候选人主页还出现了一处明显的理解错位：页面问题为「今年はやりそうなもの」，即“今年可能会流行的事物”。这里的「はやりそう」来自「流行る（はやる）」，并不是「やりそう」。曾某却回答「論文を提出する」（提交论文）。\par
+\begin{center}
+\includegraphics[width=.90\textwidth,keepaspectratio]{miscolle_profile_question.png}
+\end{center}
+\noindent\href{https://miscolle.com/tokyo2026/profile/f5}{来源：MISCOLLE 候选人主页}\par
+\phantomsection\label{p:137}
+很难进的riken\par
+\phantomsection\label{p:138}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_060.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:139}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_061.jpg}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:140}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_062.jpg}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:142}
+（其他）攻击其他参选的选手，说她们很吸引宅男粉（此处“宅男”含贬义）\par
+\phantomsection\label{p:143}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_063.jpg}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:144}
+\begin{center}
+\includegraphics[width=.60\textwidth,height=.38\textheight,keepaspectratio]{img_064.jpg}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:145}
+抖音上的访谈\par
+她根本没进入riken, 充其量只是一个打工的。\par
+\noindent\href{https://www.douyin.com/jingxuan/search/Jerry\%E3\%81\%AE\%E8\%AE\%BF\%E8\%B0\%88?aid=fd24c0c4-a802-401e-8c38-6ef0c3d9882b\&modal_id=7658578348096214690\&type=general}{相关链接（抖音）}\par
+\vspace{.35em}
+\begin{center}
+\includegraphics[height=.24\textheight,keepaspectratio]{new_pic_6.png}
+\end{center}
+\phantomsection\label{p:146}
+\begin{center}
+\includegraphics[width=.72\textwidth,height=.35\textheight,keepaspectratio]{img_065.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:148}
+\Needspace{.46\textheight}
+曾某微博上面的学历歧视\par
+\phantomsection\label{p:150}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{img_066.png}
+\end{center}
+\vspace{.15em}
+\phantomsection\label{p:151}
+曾某明显是高消费群体，却还要申请学费减免。\par
+\phantomsection\label{p:152}
+\begin{center}
+\includegraphics[width=.78\textwidth,height=.38\textheight,keepaspectratio]{new_pic_8.png}
+\end{center}
+\vspace{.15em}
+\clearpage
+\phantomsection
+\section*{结语}
+\addcontentsline{toc}{section}{结语}
+曾某曾表示，希望借助这个平台传播自己的价值观，也希望自己能够带来正向影响。也有人曾期待她能够通过自己的表现，颠覆日本人对中国人的刻板印象。\par
+但事情发展到最后，我们不得不反问：\hlred{她究竟传播了什么价值观，又颠覆了什么印象？}\par
+当一场由持续拉票引发的群聊争议，被选择性叙述为“中国留学生集体网暴”；当不同群聊、不同人员、不同性质的行为被混在一起，最终推向日本网络舆论；当无关中国留学生开始承受“集体霸凌者”“恶质中国人”等标签时，所谓“正向影响”已经不再只是她个人形象的问题。\par
+真正被传播出去的，不是一个中国留学生积极参赛、努力表达自我的故事，而是一场被包装成群体对立的舆论事件。\par
+我们不否认任何人都有为自己发声的权利。但发声不应建立在省略前因、混同责任、牺牲无关群体形象的基础上。\par
+如果一个人曾希望代表某种价值观，那么她也应当承担相应的叙事责任。\hlred{具体行为应由具体行为人负责，不应让整个东大中国留学生群体为其个人参选、争议处理和舆论传播承担代价。}\par
+\vspace{0.4em}
+\begin{center}
+\includegraphics[width=.9\textwidth,keepaspectratio]{summary_new.png}
+\end{center}
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{Miss Con 赛事背景说明}
+{\noindent\zihao{2}\bfseries\color{navblue} Miss Con 赛事背景说明\par}
+\vspace{1.1em}
+\subsection*{这场比赛是怎么运作的}
+\addcontentsline{toc}{subsection}{这场比赛是怎么运作的}
+东大Miss Con通常从公开招募开始。报名者经过面试和筛选后，成为正式候选人。接下来的几个月里，她们要不断发布照片和个人内容，呼吁网友每天投票，并参加直播、拍摄、校园活动和商业合作。最后的结果会参考网络投票、现场活动、评委评价和直播成绩等因素。\par
+对候选人来说，这是一场长期的个人账号运营。她们需要考虑照片怎么拍、内容什么时候发、怎样吸引粉丝、如何维持直播人气，还要留意其他候选人的排名。《東大新聞》采访的一名前候选人表示，主办方虽然没有明确规定每天必须发多少内容，但因为每天都需要拉票，参赛者实际上必须持续准备照片和更新账号。直播活动还设置每日任务，候选人很难不去关注粉丝数和实时排名。[5]\par
+赛事的日常组织主要由東京大学広告研究会承担，包括招募候选人、制作宣传内容、安排活动和管理比赛进度。东京大学的正式学生团体制度要求组织提交负责人、顾问教师等资料，但東京大学広告研究会没有完成这项登记。东京大学也特别说明，即使一个团体完成登记，也只代表学校掌握了其基本信息，并不代表校方认可该团体的全部活动。[6]\par
+东京大学对这场比赛的态度很明确。校方在接受《東大新聞》询问时表示，活动有企业赞助，也被用于企业宣传，属于商业性活动，与东京大学的教育和研究没有关系。校方还担心，“ミス東大”这个称号会让外界误以为东京大学支持按照外貌和传统男女形象评选学生。[2]\par
+比赛有时会在駒場祭，也就是东京大学的校园节中举行。駒場祭委员会负责审核活动和管理场地，同时限制企业宣传的范围。活动能够进入校园节，说明它获得了当届企划的出展资格，并不代表东京大学认可比赛本身。\par
+MISCOLLE则负责候选人网页、网络投票和异常投票识别。投票者可能需要通过LINE进行身份识别，平台会取得用于区分用户的内部编号。[3] MISCOLLE背后的株式会社エイジ\textperiodcentered{}エンタテインメント还公开受理企业赞助、广告投放、媒体采访和候选人的工作邀请。企业和媒体可以通过这个平台直接接触赛事和参赛者。[3][4]\par
+因此，整个比赛形成了一条清楚的分工链条：学生团体组织候选人和日常活动，MISCOLLE管理网页和投票，赞助企业提供资金和宣传资源，直播及媒体平台把候选人的关注度转化为积分、内容和商业曝光。\par
+2020年，主办方曾通过CAMPFIRE为决赛募集资金，支持者可以获得入场、节目册等回报。[10] 2025年，决赛通过LivePocket售票，候选人还参加了直播平台组织的积分比赛。[11] 这场活动已经远远超过普通学生社团在校园里举办的一次表演。\par
+资金具体怎样分配，主办方没有公开。外界看不到赞助费进入哪个账户，也不知道门票、众筹和直播活动的收益如何在学生团体、平台和合作公司之间结算。不过，从实际运作来看，比赛的商业价值已经十分清楚。\par
+\subsection*{争议为什么一直存在}
+\addcontentsline{toc}{subsection}{争议为什么一直存在}
+最长期的争议来自比赛本身的评选方式。Miss Con会按照外貌、人气、表达方式和个人形象给学生排名，并把获胜者称为“ミス東大”或“ミスター東大”。这种称号很容易让人产生一种印象：某种外貌、穿着和生活方式代表了理想的东大学生。\par
+2019年前后，东京大学校园内已经出现反对Miss/Mister Contest的活动。反对者认为，比赛把学生的外貌和私人生活变成了供大众评价和消费的内容，也会强化传统的男女形象。东京大学后来也表达了类似担忧，认为活动容易使社会误解为学校支持外貌主义和传统性别观念。[2]\par
+商业宣传是另一条长期争议。东大Miss Con过去接受过美容医疗机构等企业赞助，候选人也会在社交媒体中发布与赞助商有关的内容。商业合作为学生团体提供了举办活动所需的资金，也给候选人带来了拍摄和宣传机会，但比赛和企业广告之间的边界越来越模糊。\par
+駒場祭委员会要求学生在与企业合作时保持主导地位，活动不能直接变成企业的广告场地。委员会确认，东大Miss/Mister Contest过去曾因实际进行的企业宣传超过事前申报范围而受到处罚。[2] 这说明商业宣传过度已经实际触碰过校园节的管理规则。\par
+候选人的日常负担同样受到批评。参赛者需要长时间更新社交媒体、进行直播并动员粉丝投票。一名前候选人向《東大新聞》表示，自己和认识的往届参赛者都遇到过攻击性评论，需要亲自处理。[5]\par
+平台、赛事和赞助商可以从候选人的照片、视频、直播和话题中获得内容与流量，候选人的真实姓名、学校、外貌和个人经历则会长期留在网上。比赛结束后，相关内容仍可能继续影响她们的学习、工作和私人生活。\par
+公开页面中很难看到一套完整的候选人保护制度。主办方没有清楚说明，参赛者遭到大规模辱骂或骚扰后，可以获得怎样的法律帮助、心理支持和评论管理。比赛对候选人的宣传要求相当具体，保护责任却显得模糊。\par
+\subsection*{2020年和2025年发生了什么}
+\addcontentsline{toc}{subsection}{2020年和2025年发生了什么}
+2020年候选人神谷明采与東京大学広告研究会之间的公开冲突，是近年来最能反映主办团体内部问题的一次事件。\par
+神谷表示，在候选人与主办成员参加的一次内部活动中，有人当众向她提出涉及恋爱和性关系的露骨问题。她还批评主办方在决赛安排、众筹和投票规则上与候选人沟通不足。候选人被要求向支持者宣传比赛和众筹，却无法清楚解释资金用途和最终评选方式。[7]\par
+東京大学広告研究会随后承认，相关成员确实提出了令候选人不适的问题，并认为涉及性关系和恋爱关系的提问构成性骚扰。主办方对有关成员作出了处分，同时承认另外两名成员曾对候选人进行诽谤中伤。[7]\par
+主办方还承认，最终评选方式在决定过程中没有与候选人充分共享信息。神谷担心比赛会变成“课金游戏”，也就是支持者花的钱越多，对比赛结果的影响越大。主办方否认同一个人可以通过反复买票无限进入现场投票，但候选人对整个评选过程的不信任并没有因此消失。\par
+神谷后来表示，自己无法接受最初的说明和处理结果，并继续要求主办方协商。东京大学学生支援部门也开始了解情况。[7] 主办方处分了相关成员，却没有公开完整的调查报告，也没有说明之后建立了怎样的投诉和保护制度。\par
+这次事件说明，当时的问题已经超出个别成员说错话的范围。候选人与主办方之间缺少清楚的权利边界，重要规则没有及时沟通，内部出现针对候选人的不当言论后，也缺少独立和透明的处理程序。\par
+到了2025年，争议的重点转向了社交媒体流量和直播积分。\par
+这一年，候选人須賀ありさ因为个人经历、消费方式和社交媒体发言受到大量批评。她本人公开表示，运营方曾对她作出提醒。之后她又写道，自己是在“炎上”后取得了直播平台校内第一名。[9]\par
+直播平台的规则解释了为什么炎上可能带来排名变化。候选人通过直播和短视频获得积分，观众购买的虚拟礼物也会转化成积分。候选人连续直播可以获得额外加成，同分时还会参考直播时长、开播次数和评论数量。[8]\par
+官方活动页面进一步说明，这些直播积分会和网络投票一样，成为各大学选出冠军时的重要参考。[8] 这意味着候选人受到的关注，无论来自支持还是批评，都可能转化为观看、评论、礼物和排名。\par
+須賀ありさ最终在跨校直播活动中获得6,794,606分，排名第二，并获得2025年“ミス東大”冠军。[1][9]\par
+主办方对这次炎上的实际处理，是提醒候选人后继续比赛。她的直播、拉票和最终评选都没有暂停。这样的处理方式让争议产生的流量继续留在比赛体系中，并最终成为候选人竞争力的一部分。\par
+主办方未必主动制造了这次炎上，但它也没有阻止炎上转化为赛事价值。只要候选人没有触碰明确的退赛标准，负面关注依然可以带来观看、互动和排名。\par
+这也解释了外界为什么会认为主办方更重视流量。候选人受到攻击后，运营方最明显的动作是提醒她注意发言。与此同时，比赛继续获得关注，平台继续积累观看和互动，候选人则需要亲自面对网络辱骂和长期名誉影响。\par
+\subsection*{最后怎样理解东大 Miss Con}
+\addcontentsline{toc}{subsection}{最后怎样理解东大 Miss Con}
+东大Miss Con是一项由学生团体主办、商业平台提供网站和投票服务，并与赞助商、直播平台、票务平台和媒体合作的校园选秀活动。\par
+它给参与者提供了曝光、名次和商业机会，也给学生团体、平台和企业带来了流量与宣传价值。比赛本身已经进入了注意力经济：候选人的照片、直播、话题和争议都会成为可以被传播和利用的内容。\par
+过去几年的问题具有连续性。2020年的性骚扰、诽谤中伤和规则沟通混乱，暴露了学生主办团体内部治理薄弱。企业宣传受到处罚，说明商业合作曾经超过校园活动允许的范围。候选人需要长期发帖和直播，说明赛事把大量宣传工作交给了个人。2025年的炎上和直播排名，则进一步说明争议流量能够进入最终竞争。\par
+主办方未必会主动策划每一次炎上，但比赛规则确实会奖励关注。候选人越受关注，就越容易获得观看、评论、直播积分和投票。主办方提醒候选人后让比赛继续，也使炎上产生的热度继续为赛事服务。\par
+这场比赛对每一方都有价值。学生团体借此扩大影响力，平台获得流量，赞助商得到宣传，直播平台获得用户和消费。候选人则可能得到名气、工作邀请和进入娱乐行业的机会。不过，真正承受网络攻击和长期名誉风险的，主要还是候选人本人。\par
+因此，东大Miss Con最值得关注的问题，是比赛获得的商业价值与候选人得到的保护并不对等。赛事对于投票、直播、发帖和商业宣传有明确安排，面对性骚扰、诽谤和网络攻击时，却缺少同样清楚、公开和稳定的处理制度。\par
+\subsection*{参考资料}
+\addcontentsline{toc}{subsection}{参考资料}
+\noindent\textbf{[1]} MISCOLLE，《ミス＆ミスター東大コンテスト2025 supported by TGC CAMPUS》《ミス＆ミスター東大コンテスト2026》。\par
+\noindent\href{https://miscolle.com/tokyo2025}{2025年赛事页面}\par
+\noindent\href{https://miscolle.com/tokyo2026}{2026年赛事页面}\par
+\noindent\textbf{[2]} 東大新聞オンライン，《【検証、ミス\textperiodcentered{}ミスターコン】{\CJKsymbolfont ②} 東大は「ルッキズムや伝統的な男女のイメージを強化するかのようなイベント」と認識》，2022年12月23日。文章包括东京大学校方和駒場祭委員会的书面回答。\par
+\noindent\href{https://www.todaishimbun.org/missmister2\_20221223/}{原文}\par
+\noindent\textbf{[3]} MISCOLLE，《運営会社》《プライバシーポリシー》。\par
+\noindent\href{https://miscolle.com/company}{运营公司}\par
+\noindent\href{https://miscolle.com/privacy\_policy}{隐私政策}\par
+\noindent\textbf{[4]} MISCOLLE，《お問い合わせ》；株式会社エイジ\textperiodcentered{}エンタテインメント，《会社情報》《事業内容》。\par
+\noindent\href{https://miscolle.com/contact}{MISCOLLE联系页面}\par
+\noindent\href{https://www.age.co.jp/company/}{AGE公司信息}\par
+\noindent\href{https://www.age.co.jp/service/}{AGE业务内容}\par
+\noindent\textbf{[5]} 東大新聞オンライン，《【検証、ミス\textperiodcentered{}ミスターコン】{\CJKsymbolfont ①} 発信力の裏にはSNS疲れも？ 過去の出場者に聞く》，2022年12月23日。\par
+\noindent\href{https://www.todaishimbun.org/missmister1\_20221223/}{原文}\par
+\noindent\textbf{[6]} 東京大学，《届出学生団体等》。\par
+\noindent\href{https://www.u-tokyo.ac.jp/ja/students/clubs/h09\_01.html}{原文}\par
+\noindent\textbf{[7]} J-CASTニュース，《ミス東大候補者「セクハラがあった」などと訴え　主催の広研は一部認め謝罪、大学は「早急に事実確認進める」》，2020年10月20日。\par
+\noindent\href{https://www.j-cast.com/2020/10/20396989.html?p=all}{原文}\par
+\noindent\textbf{[8]} ミクチャ，《TGC CAMPUS 2025 Vol.1 ミス部門》《TGC CAMPUS 2025 FINAL ミス部門》。\par
+\noindent\href{https://mixch.tv/p/394cy9mr}{第一阶段活动规则}\par
+\noindent\href{https://mixch.tv/p/hnf3lemd}{最终阶段活动规则}\par
+\noindent\textbf{[9]} 須賀ありさ本人X账号、相关公开说明及ミクチャ官方排名。\par
+\noindent\href{https://x.com/misstodai2025/status/1973013812459848190}{本人公开说明}\par
+\noindent\href{https://x.com/misstodai2025}{本人账号}\par
+\noindent\href{https://mixch.tv/live/event/21928}{ミクチャ官方排名}\par
+\noindent\textbf{[10]} CAMPFIRE，《ミス＆ミスター東大コンテスト2020開催プロジェクト》。\par
+\noindent\href{https://camp-fire.jp/projects/330455/view}{原文}\par
+\noindent\textbf{[11]} LivePocket，東京大学広告研究会活动组织页面及2025年决赛售票页面。\par
+\noindent\href{https://livepocket.jp/p/7dqi\_}{主办方页面}\par
+\noindent\href{https://livepocket.jp/e/vr2i1}{决赛售票页面}\par
+\clearpage
+\clearpage
+\section*{材料范围与使用边界}
+本文旨在对与相关争议有关的已保存、已取得或公开可核对的材料，依发生时间进行整理、比对和说明，以回应“集体网暴”等指控。本文不构成对任何个人行为的法律、校纪或组织处理结论。\par
+除明确标注为原始记录、公开页面或可核对材料外，文中涉及的转述、截图、个人陈述及其解释，仅用于呈现争议发生时的材料状态与不同说法；对于尚无法独立核验的具体负面信息，本文不将其表述为既定事实。后续如出现完整原始记录、当事人说明或其他足以影响判断的材料，应据此补充、修正或删除相关表述。\par
+本文所涉及的个人相关信息，均与本事件争议、其公开言论或公众形象有关，仅用于事实核对与说明之目的。本文无意发动、组织、引导或支持任何针对特定个人的辱骂、骚扰、威胁、隐私传播或其他网络暴力行为；任何人不得将本文或其中材料用于上述目的。
+\bigskip
+\section*{AI 使用说明}
+本文件在资料整理、时间线梳理、排版及文字润饰等环节使用了 ChatGPT、Claude 等辅助工具；其中“Miss Con 赛事背景说明”部分的资料由 GPT Pro 负责收集。所有事实陈述、截图材料及最终判断均经人工对照来源核对与确认，AI 不参与事实认定与结论定性。
+\end{document}
