@@ -31,7 +31,7 @@
 ```bash
 bash build.sh
 ```
-用 `xelatex` 连跑两遍（保证目录/页码索引/超链接正确），产出 `时间线索引版.pdf`（约 17MB，38 页）。
+用 `xelatex` 连跑两遍（保证目录/页码索引/超链接正确），产出 `时间线索引版_<时间戳>.pdf`（约 17MB，38 页；文件名带当前时间）。
 
 > 必须用 **XeLaTeX**，不能用 pdfLaTeX（本文档用了 `fontspec` + 系统字体）。
 > 手动编译、字体替换、Windows 无 bash 等情况，详见 [AGENTS.md](AGENTS.md)。
@@ -41,7 +41,7 @@ bash build.sh
 ```bash
 bash make_distribution.sh          # 同时生成 200dpi 和 150dpi
 ```
-**依赖**：Ghostscript（`brew install ghostscript`）。产出 `……_分发版_200dpi.pdf` / `……_150dpi.pdf`（约 3–5MB）。
+**依赖**：Ghostscript（`brew install ghostscript`）。产出以时间戳命名的 `……_分发版_200dpi_<时间戳>.pdf` / `……_150dpi_<时间戳>.pdf`（约 3–5MB）。
 
 ## 字体说明（换电脑最容易踩的坑）
 
@@ -54,6 +54,7 @@ bash make_distribution.sh          # 同时生成 200dpi 和 150dpi
 
 `build.sh` 每次会生成随机 `BuildID` 写入 PDF 元数据，因此**每次输出的文件哈希都不同**，
 不影响任何可见排版。需要复现固定输出时：`BUILD_ID=固定值 bash build.sh`。
+同时，**输出文件名都以当前时间戳命名**（如 `时间线索引版_20260714_224122.pdf`），每次生成的文件名也不同、不会互相覆盖。
 
 ## 常见问题
 

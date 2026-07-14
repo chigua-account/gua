@@ -3,9 +3,10 @@
 # 原始 XeLaTeX 输出约 19MB，200dpi 版约 3–4MB，150dpi 版更小。
 #
 # 用法：
-#   bash make_distribution.sh            # 默认对 时间线索引版.pdf 生成 200dpi + 150dpi
-#   bash make_distribution.sh 时间线索引版.pdf 200   # 只生成 200dpi
+#   bash make_distribution.sh            # 自动取最新的 时间线索引版_*.pdf，生成 200dpi + 150dpi
+#   bash make_distribution.sh 某个.pdf 200   # 指定输入，只生成 200dpi
 #
+# 输出文件名以当前时间戳命名（YYYYMMDD_HHMMSS）。
 # 依赖：Ghostscript（命令 gs）。macOS: brew install ghostscript
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -15,18 +16,20 @@ if ! command -v gs >/dev/null 2>&1; then
   exit 1
 fi
 
-INPUT="${1:-时间线索引版.pdf}"
-if [ ! -f "$INPUT" ]; then
-  echo "错误：找不到输入 PDF：$INPUT" >&2
-  echo "请先运行 bash build.sh 生成 时间线索引版.pdf" >&2
+# 不传输入则自动取最新一次 build.sh 产出的（按修改时间排序取最新）
+INPUT="${1:-$(ls -t 时间线索引版*.pdf 2>/dev/null | head -1)}"
+if [ -z "$INPUT" ] || [ ! -f "$INPUT" ]; then
+  echo "错误：找不到输入 PDF：${INPUT:-（无）}" >&2
+  echo "请先运行 bash build.sh 生成 时间线索引版_<时间戳>.pdf" >&2
   exit 1
 fi
 
 BASE="关于东京大学中国留学生集体网暴指控的回应与事实核对_分发版"
+TS="$(date +%Y%m%d_%H%M%S)"
 
 downsample() {
   local dpi="$1"
-  local out="${BASE}_${dpi}dpi.pdf"
+  local out="${BASE}_${dpi}dpi_${TS}.pdf"
   gs -q -dNOPAUSE -dBATCH -dSAFER \
      -sDEVICE=pdfwrite \
      -dCompatibilityLevel=1.5 \

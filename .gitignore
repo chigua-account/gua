@@ -14,6 +14,6 @@
 *.fls
 *.fdb_latexmk
 
-# 生成的成品 PDF（用 build.sh / make_distribution.sh 自行编译）
-/时间线索引版.pdf
-/*_分发版_*dpi.pdf
+# 生成的成品 PDF（用 build.sh / make_distribution.sh 自行编译，文件名带时间戳）
+/时间线索引版*.pdf
+/关于*_分发版_*.pdf

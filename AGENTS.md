@@ -11,7 +11,7 @@
 - 主源文件：`关于东京大学中国留学生集体网暴指控的回应与事实核对_时间线索引版.tex`
 - 所有图片在 `assets/`，`.tex` 通过 `\graphicspath{{assets/}}` 引用。
 - 一键脚本：`build.sh`（编译）、`make_distribution.sh`（压缩分发版）。
-- 产出：`时间线索引版.pdf`（约 17MB，38 页）。
+- 产出：`时间线索引版_<时间戳>.pdf`（约 17MB，38 页；文件名带当前时间，如 `时间线索引版_20260714_224122.pdf`）。
 
 > **关键约束：必须用 `xelatex`，不能用 `pdflatex`。**
 > 文档用了 `fontspec` + 系统字体 + `xeCJK`，只有 XeLaTeX 能正确处理。
@@ -98,7 +98,7 @@ Windows 可查 `C:\Windows\Fonts`。若目标机非 mac，直接改用上面的�
 bash build.sh
 ```
 脚本做两件事：① 生成随机 `BuildID` 注入 PDF 元数据（保证每次输出 hash 不同，见第 5 节）；② 用 `xelatex` **连跑两遍**（第一遍建目录/页码索引，第二遍填正确）。
-产出 `时间线索引版.pdf`。
+产出以当前时间戳命名的 `时间线索引版_<时间戳>.pdf`（如 `时间线索引版_20260714_224122.pdf`）。
 
 ### 方式 B：手动编译（Windows 无 bash 时）
 在项目根目录，用 **同一个** BuildID 跑两遍（`时间线索引版` 是输出文件名）：
@@ -118,11 +118,11 @@ latexmk -xelatex -jobname=时间线索引版 关于东京大学中国留学生�
 ## 4. 生成压缩分发版（可选，需 Ghostscript）
 清晰版约 17MB，用 Ghostscript 下采样可压到 3–5MB：
 ```bash
-bash make_distribution.sh                 # 同时出 200dpi 和 150dpi
-bash make_distribution.sh 时间线索引版.pdf 200   # 只出 200dpi
+bash make_distribution.sh                 # 自动取最新的 时间线索引版_*.pdf，出 200dpi + 150dpi
+bash make_distribution.sh 某个.pdf 200    # 指定输入，只出 200dpi
 ```
-产出 `关于……_分发版_200dpi.pdf`、`……_150dpi.pdf`。
-（先跑过 `build.sh` 得到 `时间线索引版.pdf` 才能压。）
+产出以时间戳命名的 `关于……_分发版_200dpi_<时间戳>.pdf`、`……_150dpi_<时间戳>.pdf`。
+（先跑过 `build.sh` 得到 `时间线索引版_<时间戳>.pdf` 才能压；不传参会自动取最新一个。）
 
 ---
 
@@ -151,4 +151,4 @@ bash make_distribution.sh 时间线索引版.pdf 200   # 只出 200dpi
 ## 7. 给 AI 助手的一句话总结
 
 > 安装 TeX Live/MacTeX（含 xelatex 与 ctex/xeCJK）→ 若非 macOS 则按第 2 节替换 `.tex` 第 7–9 行字体 →
-> 运行 `bash build.sh`（或方式 B 手动跑两遍 xelatex）→ 得到 `时间线索引版.pdf`。
+> 运行 `bash build.sh`（或方式 B 手动跑两遍 xelatex）→ 得到 `时间线索引版_<时间戳>.pdf`。

@@ -17,11 +17,18 @@ fi
 # 每次编译生成一个随机构建标识，注入 PDF 元数据，保证每次输出的 hash 都不同。
 # （可用 BUILD_ID 环境变量覆盖；留空则用随机 UUID。）
 RID="${BUILD_ID:-$(uuidgen | tr -d '-')}"
+# 输出文件名以当前时间戳命名（YYYYMMDD_HHMMSS）
+TS="$(date +%Y%m%d_%H%M%S)"
 echo "构建标识 BuildID = $RID"
 
 # 跑两遍，保证目录（TOC）、页码索引、超链接都正确
+# 编译时用固定 jobname（保持 aux/toc 稳定，不产生一堆中间文件）
 xelatex -interaction=nonstopmode -halt-on-error -jobname="$JOB" "\def\BuildID{$RID}\input{$TEX}"
 xelatex -interaction=nonstopmode -halt-on-error -jobname="$JOB" "\def\BuildID{$RID}\input{$TEX}"
 
+# 最终产物按时间戳命名
+OUT="${JOB}_${TS}.pdf"
+mv -f "${JOB}.pdf" "$OUT"
+
 echo ""
-echo "完成 -> ${JOB}.pdf"
+echo "完成 -> ${OUT}"
